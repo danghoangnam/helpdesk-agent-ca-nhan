@@ -1,5 +1,7 @@
 langchain
 langgraph
+langchain-openai
+python-dotenv
 pydantic
 ipykernel
 openai
