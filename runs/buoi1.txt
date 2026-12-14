@@ -1,0 +1,41 @@
+Đang chạy thử 3 loại yêu cầu bằng model Qwen-27B, tối đa 5 vòng/yêu cầu
+
+Khách: iPhone 16 đang bán giá bao nhiêu, có khuyến mãi gì không shop?
+  -> Loại yêu cầu: Hỏi giá và chương trình khuyến mãi (hoi_gia_khuyen_mai) | vòng lặp: 1/5 | công cụ: tra_cuu_ton_kho
+  -> Agent: Dạ em chào anh/chị! Em vừa kiểm tra giá **iPhone 16 128GB (màu đen)** tại các cửa hàng Bình Dương như sau:
+
+- **Cửa hàng Bến Cát**: 19.990.000đ – Còn hàng (2 sản phẩm)
+- **Cửa hàng Thủ Dầu Một**: 19.990.000đ – Còn hàng (5 sản phẩm)
+
+Về chương trình khuyến mãi, hiện hệ thống chưa có thông tin ưu đãi cụ thể cho mẫu này. Anh/chị có thể để lại **số điện thoại** để bộ phận khuyến mãi liên hệ tư vấn, hoặc ghé trực tiếp cửa hàng gần nhất để được hỗ trợ chi tiết hơn ạ.
+
+Em có thể hỗ trợ thêm gì khác không ạ? 😊
+
+Khách: Shop còn iPhone 16 ở Thủ Dầu Một không ạ?
+  -> Loại yêu cầu: Kiểm tra hàng tồn kho (tra_cuu_ton_kho) | vòng lặp: 1/5 | công cụ: tra_cuu_ton_kho
+  -> Agent: Dạ có ạ! iPhone 16 tại chi nhánh Thủ Dầu Một hiện còn hàng:
+
+- **iPhone 16 128GB màu đen** (IP16-128-BLK)
+  - Cửa hàng: Thủ Dầu Một (TDM001)
+  - Giá: **19.990.000đ**
+  - Tồn kho: 5 sản phẩm – Còn hàng
+
+Anh/chị cần em hỗ trợ thêm gì không ạ?
+
+Khách: Đơn DH00126 của mình đang ở đâu rồi shop?
+  -> Loại yêu cầu: Tra cứu đơn hàng (tra_cuu_don_hang) | vòng lặp: 1/5 | công cụ: tra_cuu_don_hang
+  -> Agent: Chào bạn, đơn hàng **DH00126** của bạn đang ở trạng thái:
+
+- **Trạng thái:** Đang trên đường giao đến khách (out for delivery)
+- **Dự kiến giao:** 14/12/2026
+- **Địa chỉ giao:** Phường Tân Định, Bến Cát, Bình Dương
+- **Thanh toán:** COD (nhận hàng trả tiền)
+
+**Sản phẩm trong đơn:**
+- iPad 11 inch 128GB màu bạc x1 – 9.990.000đ
+- Ốp lưng iPad 11 inch x1 – 390.000đ
+- **Tổng tiền:** 10.380.000đ
+
+**Ghi chú:** Shipper đang liên hệ với bạn, bạn nhớ nghe máy để nhận hàng nhé!
+
+Nếu có gì cần hỗ trợ thêm, cứ nhắn mình nha. 😊
