@@ -1,0 +1,122 @@
+[
+  {
+    "product_id": "SS-S25-256-BLK",
+    "product_name": "Samsung Galaxy S25 256GB màu đen",
+    "category": "Điện thoại",
+    "brand": "Samsung",
+    "store_id": "BC001",
+    "store_name": "Cửa hàng giả lập Bến Cát",
+    "store_location": "Bến Cát, Bình Dương",
+    "quantity": 3,
+    "price_vnd": 21990000,
+    "availability": "in_stock"
+  },
+  {
+    "product_id": "SS-S25-256-BLK",
+    "product_name": "Samsung Galaxy S25 256GB màu đen",
+    "category": "Điện thoại",
+    "brand": "Samsung",
+    "store_id": "DA001",
+    "store_name": "Cửa hàng giả lập Dĩ An",
+    "store_location": "Dĩ An, Bình Dương",
+    "quantity": 0,
+    "price_vnd": 21990000,
+    "availability": "out_of_stock"
+  },
+  {
+    "product_id": "IP16-128-BLK",
+    "product_name": "iPhone 16 128GB màu đen",
+    "category": "Điện thoại",
+    "brand": "Apple",
+    "store_id": "BC001",
+    "store_name": "Cửa hàng giả lập Bến Cát",
+    "store_location": "Bến Cát, Bình Dương",
+    "quantity": 2,
+    "price_vnd": 19990000,
+    "availability": "in_stock"
+  },
+  {
+    "product_id": "IP16-128-BLK",
+    "product_name": "iPhone 16 128GB màu đen",
+    "category": "Điện thoại",
+    "brand": "Apple",
+    "store_id": "TDM001",
+    "store_name": "Cửa hàng giả lập Thủ Dầu Một",
+    "store_location": "Thủ Dầu Một, Bình Dương",
+    "quantity": 5,
+    "price_vnd": 19990000,
+    "availability": "in_stock"
+  },
+  {
+    "product_id": "XRN14-256-BLU",
+    "product_name": "Xiaomi Redmi Note 14 256GB màu xanh",
+    "category": "Điện thoại",
+    "brand": "Xiaomi",
+    "store_id": "BC001",
+    "store_name": "Cửa hàng giả lập Bến Cát",
+    "store_location": "Bến Cát, Bình Dương",
+    "quantity": 8,
+    "price_vnd": 5990000,
+    "availability": "in_stock"
+  },
+  {
+    "product_id": "MBA-M3-256-SLV",
+    "product_name": "MacBook Air M3 13 inch 256GB màu bạc",
+    "category": "Laptop",
+    "brand": "Apple",
+    "store_id": "BC001",
+    "store_name": "Cửa hàng giả lập Bến Cát",
+    "store_location": "Bến Cát, Bình Dương",
+    "quantity": 1,
+    "price_vnd": 25990000,
+    "availability": "low_stock"
+  },
+  {
+    "product_id": "LEN-IPS3-I5",
+    "product_name": "Lenovo IdeaPad Slim 3 Core i5",
+    "category": "Laptop",
+    "brand": "Lenovo",
+    "store_id": "DA001",
+    "store_name": "Cửa hàng giả lập Dĩ An",
+    "store_location": "Dĩ An, Bình Dương",
+    "quantity": 4,
+    "price_vnd": 14990000,
+    "availability": "in_stock"
+  },
+  {
+    "product_id": "IPAD11-128-SLV",
+    "product_name": "iPad 11 inch 128GB màu bạc",
+    "category": "Máy tính bảng",
+    "brand": "Apple",
+    "store_id": "BC001",
+    "store_name": "Cửa hàng giả lập Bến Cát",
+    "store_location": "Bến Cát, Bình Dương",
+    "quantity": 2,
+    "price_vnd": 9990000,
+    "availability": "in_stock"
+  },
+  {
+    "product_id": "AP4-WHT",
+    "product_name": "Apple AirPods 4 màu trắng",
+    "category": "Phụ kiện",
+    "brand": "Apple",
+    "store_id": "BC001",
+    "store_name": "Cửa hàng giả lập Bến Cát",
+    "store_location": "Bến Cát, Bình Dương",
+    "quantity": 0,
+    "price_vnd": 3490000,
+    "availability": "out_of_stock"
+  },
+  {
+    "product_id": "SS-BUDS3-WHT",
+    "product_name": "Samsung Galaxy Buds3 màu trắng",
+    "category": "Phụ kiện",
+    "brand": "Samsung",
+    "store_id": "TDM001",
+    "store_name": "Cửa hàng giả lập Thủ Dầu Một",
+    "store_location": "Thủ Dầu Một, Bình Dương",
+    "quantity": 6,
+    "price_vnd": 2990000,
+    "availability": "in_stock"
+  }
+]

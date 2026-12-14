@@ -1,0 +1,218 @@
+[
+  {
+    "order_id": "DH00123",
+    "customer_name": "Nguyen Minh An",
+    "phone": "0901234567",
+    "order_date": "2026-12-08",
+    "status": "shipped",
+    "status_vi": "Đang giao hàng",
+    "payment_method": "COD",
+    "shipping_address": "Phường Mỹ Phước, Bến Cát, Bình Dương",
+    "items": [
+      {
+        "product_id": "IP16-128-BLK",
+        "product_name": "iPhone 16 128GB màu đen",
+        "quantity": 1,
+        "unit_price_vnd": 19990000
+      }
+    ],
+    "total_amount_vnd": 19990000,
+    "expected_delivery_date": "2026-12-15",
+    "note": "Khách muốn nhận hàng ngoài giờ hành chính"
+  },
+  {
+    "order_id": "DH00124",
+    "customer_name": "Tran Thu Ha",
+    "phone": "0912345678",
+    "order_date": "2026-12-09",
+    "status": "processing",
+    "status_vi": "Đang xử lý",
+    "payment_method": "Chuyển khoản",
+    "shipping_address": "Phường Phú Lợi, Thủ Dầu Một, Bình Dương",
+    "items": [
+      {
+        "product_id": "SS-S25-256-BLK",
+        "product_name": "Samsung Galaxy S25 256GB màu đen",
+        "quantity": 1,
+        "unit_price_vnd": 21990000
+      }
+    ],
+    "total_amount_vnd": 21990000,
+    "expected_delivery_date": "2026-12-16",
+    "note": "Đơn hàng đang được chuẩn bị"
+  },
+  {
+    "order_id": "DH00125",
+    "customer_name": "Le Quoc Bao",
+    "phone": "0923456789",
+    "order_date": "2026-12-07",
+    "status": "delivered",
+    "status_vi": "Đã giao hàng",
+    "payment_method": "COD",
+    "shipping_address": "Phường Đông Hòa, Dĩ An, Bình Dương",
+    "items": [
+      {
+        "product_id": "XRN14-256-BLU",
+        "product_name": "Xiaomi Redmi Note 14 256GB màu xanh",
+        "quantity": 1,
+        "unit_price_vnd": 5990000
+      }
+    ],
+    "total_amount_vnd": 5990000,
+    "expected_delivery_date": "2026-12-10",
+    "note": "Khách đã nhận và thanh toán đủ"
+  },
+  {
+    "order_id": "DH00126",
+    "customer_name": "Pham Gia Linh",
+    "phone": "0934567890",
+    "order_date": "2026-12-10",
+    "status": "out_for_delivery",
+    "status_vi": "Đang trên đường giao đến khách",
+    "payment_method": "COD",
+    "shipping_address": "Phường Tân Định, Bến Cát, Bình Dương",
+    "items": [
+      {
+        "product_id": "IPAD11-128-SLV",
+        "product_name": "iPad 11 inch 128GB màu bạc",
+        "quantity": 1,
+        "unit_price_vnd": 9990000
+      },
+      {
+        "product_id": "CASE-IPAD11",
+        "product_name": "Ốp lưng iPad 11 inch",
+        "quantity": 1,
+        "unit_price_vnd": 390000
+      }
+    ],
+    "total_amount_vnd": 10380000,
+    "expected_delivery_date": "2026-12-14",
+    "note": "Shipper đang liên hệ khách hàng"
+  },
+  {
+    "order_id": "DH00127",
+    "customer_name": "Vo Thanh Tung",
+    "phone": "0945678901",
+    "order_date": "2026-12-05",
+    "status": "cancelled",
+    "status_vi": "Đã hủy",
+    "payment_method": "COD",
+    "shipping_address": "Phường An Bình, Dĩ An, Bình Dương",
+    "items": [
+      {
+        "product_id": "MBA-M3-256-SLV",
+        "product_name": "MacBook Air M3 13 inch 256GB màu bạc",
+        "quantity": 1,
+        "unit_price_vnd": 25990000
+      }
+    ],
+    "total_amount_vnd": 25990000,
+    "expected_delivery_date": null,
+    "note": "Khách yêu cầu hủy trước khi giao"
+  },
+  {
+    "order_id": "DH00128",
+    "customer_name": "Dang Ngoc Mai",
+    "phone": "0956789012",
+    "order_date": "2026-12-11",
+    "status": "awaiting_payment",
+    "status_vi": "Chờ thanh toán",
+    "payment_method": "Chuyển khoản",
+    "shipping_address": "Phường Chánh Nghĩa, Thủ Dầu Một, Bình Dương",
+    "items": [
+      {
+        "product_id": "LEN-IPS3-I5",
+        "product_name": "Lenovo IdeaPad Slim 3 Core i5",
+        "quantity": 1,
+        "unit_price_vnd": 14990000
+      }
+    ],
+    "total_amount_vnd": 14990000,
+    "expected_delivery_date": null,
+    "note": "Đơn hàng chưa ghi nhận thanh toán"
+  },
+  {
+    "order_id": "DH00129",
+    "customer_name": "Bui Hoang Nam",
+    "phone": "0967890123",
+    "order_date": "2026-12-06",
+    "status": "ready_for_pickup",
+    "status_vi": "Có thể nhận tại cửa hàng",
+    "payment_method": "Thanh toán tại cửa hàng",
+    "shipping_address": "Cửa hàng giả lập Bến Cát, Bình Dương",
+    "items": [
+      {
+        "product_id": "AP4-WHT",
+        "product_name": "Apple AirPods 4 màu trắng",
+        "quantity": 1,
+        "unit_price_vnd": 3490000
+      }
+    ],
+    "total_amount_vnd": 3490000,
+    "expected_delivery_date": null,
+    "note": "Khách nhận hàng tại cửa hàng"
+  },
+  {
+    "order_id": "DH00130",
+    "customer_name": "Hoang Yen Nhi",
+    "phone": "0978901234",
+    "order_date": "2026-12-12",
+    "status": "processing",
+    "status_vi": "Đang xử lý",
+    "payment_method": "Thẻ ngân hàng",
+    "shipping_address": "Phường Bình An, Dĩ An, Bình Dương",
+    "items": [
+      {
+        "product_id": "SS-BUDS3-WHT",
+        "product_name": "Samsung Galaxy Buds3 màu trắng",
+        "quantity": 2,
+        "unit_price_vnd": 2990000
+      }
+    ],
+    "total_amount_vnd": 5980000,
+    "expected_delivery_date": "2026-12-17",
+    "note": "Đơn hàng gồm 2 sản phẩm"
+  },
+  {
+    "order_id": "DH00131",
+    "customer_name": "Do Tuan Kiet",
+    "phone": "0989012345",
+    "order_date": "2026-12-04",
+    "status": "returned",
+    "status_vi": "Đã tiếp nhận yêu cầu trả hàng",
+    "payment_method": "COD",
+    "shipping_address": "Phường Mỹ Phước, Bến Cát, Bình Dương",
+    "items": [
+      {
+        "product_id": "IP16-128-BLK",
+        "product_name": "iPhone 16 128GB màu đen",
+        "quantity": 1,
+        "unit_price_vnd": 19990000
+      }
+    ],
+    "total_amount_vnd": 19990000,
+    "expected_delivery_date": null,
+    "note": "Yêu cầu trả hàng đang được bộ phận hỗ trợ xử lý"
+  },
+  {
+    "order_id": "DH00132",
+    "customer_name": "Nguyen Bao Tram",
+    "phone": "0990123456",
+    "order_date": "2026-12-13",
+    "status": "shipped",
+    "status_vi": "Đang giao hàng",
+    "payment_method": "Ví điện tử",
+    "shipping_address": "Phường Hòa Phú, Thủ Dầu Một, Bình Dương",
+    "items": [
+      {
+        "product_id": "SS-S25-256-BLK",
+        "product_name": "Samsung Galaxy S25 256GB màu đen",
+        "quantity": 1,
+        "unit_price_vnd": 21990000
+      }
+    ],
+    "total_amount_vnd": 21990000,
+    "expected_delivery_date": "2026-12-18",
+    "note": "Đơn vị vận chuyển đã tiếp nhận hàng"
+  }
+]
